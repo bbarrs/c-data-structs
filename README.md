@@ -1,6 +1,6 @@
 # C Data Structures
 
-Fundamental data structures implemented in C. Modularized and tested. See headers for documentation and source files for implementation.
+Fundamental data structures implemented in C. Modularized and tested. See headers and module-level READMEs for documentation and source files for implementation.
 
 We have:
 
